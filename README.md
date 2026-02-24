@@ -27,15 +27,26 @@ than its average OVR suggests.
 ## Installation
 
 ```bash
-# Clone or open the project, then install dependencies
+# Create and activate a virtual environment
+python3 -m venv .venv
+source .venv/bin/activate      # macOS / Linux
+# .venv\Scripts\activate       # Windows
+
+# Install dependencies
 pip install -r requirements.txt
 ```
+
+The virtual environment is gitignored. You'll need to activate it each time you open a
+new terminal session before running the app or tests.
 
 ---
 
 ## Running the Application
 
 ```bash
+# Ensure the virtual environment is active first
+source .venv/bin/activate      # macOS / Linux
+
 python3 main.py
 ```
 
@@ -144,6 +155,9 @@ sbc-builder/
 ## Running the Tests
 
 ```bash
+# Ensure the virtual environment is active first
+source .venv/bin/activate      # macOS / Linux
+
 python3 -m pytest tests/
 ```
 
