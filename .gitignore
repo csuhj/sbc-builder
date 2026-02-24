@@ -6,3 +6,5 @@ sbcs/
 *.egg-info/
 dist/
 build/
+.DS_Store
+.devcontainer
