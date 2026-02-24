@@ -1,3 +1,7 @@
+# Production
 pandas>=2.0
 pulp>=2.7
 rich>=13.0
+
+# Testing
+pytest>=9.0
